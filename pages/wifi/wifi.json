@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "WiFi 配置",
+  "navigationStyle": "custom",
+  "navigationBarTextStyle": "black",
+  "backgroundColor": "#F5F5F5",
+  "usingComponents": {}
+}

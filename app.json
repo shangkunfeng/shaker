@@ -1,0 +1,51 @@
+{
+  "pages": [
+    "pages/wifi/wifi",
+    "pages/index/index",
+    "pages/list/list",
+    "pages/mine/mine",
+    "pages/device/device",
+    "pages/history/history",
+    "pages/alarm/alarm",
+    "pages/curve/curve",
+    "pages/curve-detail/curve-detail"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "摇床",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F5F5F5"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#ffd700",
+    "backgroundColor": "#152a52",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tab/home.png",
+        "selectedIconPath": "static/tab/home-active.png"
+      },
+      {
+        "pagePath": "pages/list/list",
+        "text": "列表",
+        "iconPath": "static/tab/list.png",
+        "selectedIconPath": "static/tab/list-active.png"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的",
+        "iconPath": "static/tab/mine.png",
+        "selectedIconPath": "static/tab/mine-active.png"
+      }
+    ]
+  },
+  "permission": {
+    "scope.bluetooth": {
+      "desc": "用于连接摇床开发板并发送 WiFi 名称和密码"
+    }
+  },
+  "usingComponents": {}
+}

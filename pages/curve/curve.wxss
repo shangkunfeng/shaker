@@ -1,0 +1,279 @@
+.page.data-v-db3fbf35 {
+		min-height: 100vh;
+		background: linear-gradient(180deg, #7a8599 0%, #8e99aa 40%, #9aa3b2 100%);
+		box-sizing: border-box;
+}
+.curve-scroll.data-v-db3fbf35 {
+		width: 100%;
+		box-sizing: border-box;
+}
+.curve-grid.data-v-db3fbf35 {
+		display: flex;
+		flex-wrap: wrap;
+		padding: 32rpx 20rpx 24rpx;
+		box-sizing: border-box;
+}
+.curve-item.data-v-db3fbf35 {
+		width: 33.33%;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		padding: 16rpx 10rpx 32rpx;
+		box-sizing: border-box;
+}
+.curve-item:active .icon-box.data-v-db3fbf35 {
+		transform: scale(0.96);
+}
+.icon-box.data-v-db3fbf35 {
+		width: 136rpx;
+		height: 136rpx;
+		background: linear-gradient(145deg, #ffffff 0%, #f4f8fc 100%);
+		border-radius: 22rpx;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: space-between;
+		margin-bottom: 16rpx;
+		box-shadow: 0 8rpx 20rpx rgba(0, 0, 0, 0.18), inset 0 2rpx 0 rgba(255, 255, 255, 0.9);
+		overflow: hidden;
+		transition: transform 0.15s ease;
+}
+.theme-temp.data-v-db3fbf35 {
+		border: 3rpx solid #ff8a80;
+		box-shadow: 0 8rpx 20rpx rgba(229, 57, 53, 0.25), inset 0 2rpx 0 rgba(255, 255, 255, 0.9);
+}
+.theme-rpm.data-v-db3fbf35 {
+		border: 3rpx solid #64b5f6;
+		box-shadow: 0 8rpx 20rpx rgba(25, 118, 210, 0.25), inset 0 2rpx 0 rgba(255, 255, 255, 0.9);
+}
+.theme-co2.data-v-db3fbf35 {
+		border: 3rpx solid #5c7cfa;
+		box-shadow: 0 8rpx 20rpx rgba(26, 61, 114, 0.28), inset 0 2rpx 0 rgba(255, 255, 255, 0.9);
+}
+.theme-humi.data-v-db3fbf35 {
+		border: 3rpx solid #81c784;
+		box-shadow: 0 8rpx 20rpx rgba(67, 160, 71, 0.25), inset 0 2rpx 0 rgba(255, 255, 255, 0.9);
+}
+.icon-inner.data-v-db3fbf35 {
+		flex: 1;
+		width: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding-top: 8rpx;
+}
+.mini-chart.data-v-db3fbf35 {
+		width: 100%;
+		height: 32rpx;
+		background: rgba(0, 0, 0, 0.05);
+		display: flex;
+		align-items: flex-end;
+		justify-content: space-between;
+		padding: 4rpx 14rpx 6rpx;
+		box-sizing: border-box;
+}
+.chart-bar.data-v-db3fbf35 {
+		width: 8rpx;
+		min-height: 6rpx;
+		border-radius: 4rpx 4rpx 2rpx 2rpx;
+}
+.theme-temp .chart-bar.data-v-db3fbf35 {
+		background: linear-gradient(180deg, #ff8a80 0%, #ef5350 100%);
+}
+.theme-rpm .chart-bar.data-v-db3fbf35 {
+		background: linear-gradient(180deg, #64b5f6 0%, #1e88e5 100%);
+}
+.theme-co2 .chart-bar.data-v-db3fbf35 {
+		background: linear-gradient(180deg, #7986cb 0%, #3949ab 100%);
+}
+.theme-humi .chart-bar.data-v-db3fbf35 {
+		background: linear-gradient(180deg, #81c784 0%, #43a047 100%);
+}
+.curve-label.data-v-db3fbf35 {
+		color: #fff;
+		font-size: 26rpx;
+		font-weight: 500;
+		text-align: center;
+		line-height: 1.35;
+		text-shadow: 0 2rpx 6rpx rgba(0, 0, 0, 0.35);
+		letter-spacing: 1rpx;
+}
+
+	/* ===== 温度图标 ===== */
+.icon-temp.data-v-db3fbf35 {
+		display: flex;
+		align-items: center;
+}
+.temp-scale.data-v-db3fbf35 {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		height: 56rpx;
+		padding: 2rpx 0;
+		margin-right: 6rpx;
+}
+.scale-line.data-v-db3fbf35 {
+		width: 14rpx;
+		height: 3rpx;
+		background: #ffcdd2;
+		border-radius: 2rpx;
+}
+.temp-body.data-v-db3fbf35 {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+}
+.temp-stem.data-v-db3fbf35 {
+		width: 10rpx;
+		height: 40rpx;
+		background: linear-gradient(90deg, #ef5350 0%, #ff7043 50%, #ef5350 100%);
+		border-radius: 6rpx 6rpx 0 0;
+		box-shadow: inset -2rpx 0 4rpx rgba(0, 0, 0, 0.1);
+}
+.temp-bulb.data-v-db3fbf35 {
+		width: 32rpx;
+		height: 32rpx;
+		margin-top: -4rpx;
+		background: radial-gradient(circle at 35% 30%, #ff8a65 0%, #e53935 55%, #c62828 100%);
+		border-radius: 50%;
+		border: 3rpx solid #b71c1c;
+		box-shadow: 0 4rpx 8rpx rgba(229, 57, 53, 0.35);
+}
+
+	/* ===== 转速图标 ===== */
+.icon-gauge.data-v-db3fbf35 {
+		width: 72rpx;
+		height: 72rpx;
+		position: relative;
+}
+.gauge-ring.data-v-db3fbf35 {
+		position: absolute;
+		top: 6rpx;
+		left: 4rpx;
+		width: 64rpx;
+		height: 36rpx;
+		border: 7rpx solid transparent;
+		border-top-color: #42a5f5;
+		border-left-color: #1e88e5;
+		border-right-color: #64b5f6;
+		border-radius: 64rpx 64rpx 0 0;
+		box-sizing: border-box;
+}
+.gauge-tick.data-v-db3fbf35 {
+		position: absolute;
+		width: 4rpx;
+		height: 8rpx;
+		background: #90caf9;
+		border-radius: 2rpx;
+		bottom: 22rpx;
+}
+.tick-1.data-v-db3fbf35 { left: 10rpx; transform: rotate(-50deg);
+}
+.tick-2.data-v-db3fbf35 { left: 34rpx; transform: rotate(0deg);
+}
+.tick-3.data-v-db3fbf35 { right: 10rpx; transform: rotate(50deg);
+}
+.gauge-needle.data-v-db3fbf35 {
+		width: 5rpx;
+		height: 30rpx;
+		background: linear-gradient(180deg, #1565c0 0%, #42a5f5 100%);
+		position: absolute;
+		left: 50%;
+		bottom: 18rpx;
+		margin-left: -2rpx;
+		transform-origin: bottom center;
+		border-radius: 3rpx 3rpx 0 0;
+		box-shadow: 0 2rpx 4rpx rgba(21, 101, 192, 0.3);
+}
+.gauge-hub.data-v-db3fbf35 {
+		width: 14rpx;
+		height: 14rpx;
+		background: radial-gradient(circle, #64b5f6 0%, #1565c0 100%);
+		border: 2rpx solid #fff;
+		border-radius: 50%;
+		position: absolute;
+		left: 50%;
+		bottom: 12rpx;
+		margin-left: -7rpx;
+		box-shadow: 0 2rpx 6rpx rgba(0, 0, 0, 0.2);
+}
+
+	/* ===== CO2 图标 ===== */
+.icon-co2.data-v-db3fbf35 {
+		width: 80rpx;
+		height: 56rpx;
+		position: relative;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+}
+.cloud.data-v-db3fbf35 {
+		position: absolute;
+		background: linear-gradient(180deg, #7986cb 0%, #3949ab 100%);
+		border-radius: 50%;
+		box-shadow: 0 4rpx 8rpx rgba(57, 73, 171, 0.3);
+}
+.cloud-left.data-v-db3fbf35 {
+		width: 22rpx;
+		height: 22rpx;
+		left: 4rpx;
+		top: 18rpx;
+}
+.cloud-main.data-v-db3fbf35 {
+		width: 36rpx;
+		height: 36rpx;
+		left: 18rpx;
+		top: 8rpx;
+}
+.cloud-right.data-v-db3fbf35 {
+		width: 24rpx;
+		height: 24rpx;
+		right: 6rpx;
+		top: 16rpx;
+}
+.co2-text.data-v-db3fbf35 {
+		position: relative;
+		z-index: 2;
+		font-size: 22rpx;
+		font-weight: 700;
+		color: #fff;
+		text-shadow: 0 1rpx 3rpx rgba(0, 0, 0, 0.35);
+		letter-spacing: -1rpx;
+}
+
+	/* ===== 湿度图标 ===== */
+.icon-humi.data-v-db3fbf35 {
+		width: 64rpx;
+		height: 64rpx;
+		position: relative;
+}
+.drop.data-v-db3fbf35 {
+		position: absolute;
+		background: linear-gradient(135deg, #a5d6a7 0%, #43a047 50%, #2e7d32 100%);
+		border-radius: 50% 50% 50% 0;
+		transform: rotate(-45deg);
+		box-shadow: inset -2rpx -2rpx 6rpx rgba(255, 255, 255, 0.35), 0 4rpx 8rpx rgba(46, 125, 50, 0.3);
+}
+.drop-lg.data-v-db3fbf35 {
+		width: 28rpx;
+		height: 38rpx;
+		left: 8rpx;
+		top: 12rpx;
+}
+.drop-sm.data-v-db3fbf35 {
+		width: 20rpx;
+		height: 28rpx;
+		right: 10rpx;
+		top: 18rpx;
+		opacity: 0.92;
+}
+.humi-shine.data-v-db3fbf35 {
+		position: absolute;
+		width: 8rpx;
+		height: 14rpx;
+		background: rgba(255, 255, 255, 0.55);
+		border-radius: 4rpx;
+		left: 16rpx;
+		top: 20rpx;
+		transform: rotate(-45deg);
+}
